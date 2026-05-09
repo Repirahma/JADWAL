@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Jadwal Tugas Kuliah</title>
+
+  <!-- PWA -->
+  <link
+    rel="manifest"
+    href="manifest.json"
+  >
+
+  <!-- CSS -->
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+  <!-- FULLCALENDAR -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.17/main.min.css"
+  >
+
+</head>
+<body>
+
+  <h1>Jadwal Tugas Kuliah</h1>
+
+  <!-- FORM -->
+  <div class="card">
+
+    <input
+      type="text"
+      id="namaTugas"
+      placeholder="Masukkan nama tugas"
+    >
+
+    <input
+      type="date"
+      id="tanggalTugas"
+    >
+
+    <select id="statusTugas">
+
+      <option value="Belum">
+        Belum
+      </option>
+
+      <option value="Selesai">
+        Selesai
+      </option>
+
+    </select>
+
+    <button id="btnTambah">
+      Tambah Tugas
+    </button>
+
+  </div>
+
+  <!-- LIST -->
+  <div class="card">
+
+    <h2>Daftar Tugas</h2>
+
+    <ul id="listTugas"></ul>
+
+  </div>
+
+  <!-- KALENDER -->
+  <div class="card">
+
+    <h2>Kalender</h2>
+
+    <div id="calendar"></div>
+
+  </div>
+
+  <!-- GRAFIK -->
+  <div class="card kecil">
+
+    <h2>Grafik Tugas</h2>
+
+    <canvas id="grafik"></canvas>
+
+  </div>
+
+  <!-- FULLCALENDAR -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.17/index.global.min.js"></script>
+
+  <!-- CHART -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>

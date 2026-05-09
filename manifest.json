@@ -1,0 +1,9 @@
+{
+  "name": "TaskFlow Kuliah",
+  "short_name": "TaskFlow",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait"
+}
